@@ -1,6 +1,6 @@
 LOCAL_PATH := $(call my-dir)
 include $(CLEAR_VARS)
-LOCAL_MODULE := GoreAML
+LOCAL_MODULE := ZoneDamage
 AML_ABS := $(abspath $(AML_INC))
 AML_SRCS := $(wildcard $(AML_ABS)/mod/*.cpp)
 $(info AML sources: $(AML_SRCS))
