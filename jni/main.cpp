@@ -1,5 +1,6 @@
 #include <mod/amlmod.h>
 #include <mod/logger.h>
+#include <mod/config.h>
 
 MYMODCFG(net.nomention.goreaml, GoreAML, 1.0.0, nomention)
 
@@ -8,7 +9,7 @@ void* hGTASA = NULL;
 
 static void* FindSym(const char* name)
 {
-    void* p = aml->GetSym(hGTASA, name);
+    void* p = (void*)aml->GetSym(hGTASA, name);
     logger->Info("%s -> %s", name, p ? "FOUND" : "NOT FOUND");
     return p;
 }
